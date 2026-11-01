@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3 - Responsive Gallery</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 30px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Responsive Image Gallery</h1>
+
+    <div class="gallery">
+
+        <img src="../assets/NatureImg1.jpg" alt="Nature">
+        <img src="../assets/NatureImg2.jpg" alt="Mountain">
+        <img src="../assets/NatureImg3.jpg" alt="Landscape">
+        <img src="../assets/NatureImg4.jpg" alt="Animal">
+        <img src="../assets/NatureImg5.jpg" alt="River">
+        <img src="../assets/NatureImg6.jpg" alt="Nature">
+        <img src="../assets/NatureImg7.jpg" alt="Forest">
+        <img src="../assets/NatureImg8.jpg" alt="Scenery">
+
+    </div>
+
+</body>
+</html>
