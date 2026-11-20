@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>College Fest Registration</title></head>
+<body>
+  <h1>Spandan 2026 - College Fest Registration</h1>
+  <form action="#" method="post">
+    <p><label>Full Name: <input type="text" name="name" required></label></p>
+    <p><label>Email: <input type="email" name="email" required></label></p>
+    <p><label>Phone: <input type="tel" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required></label></p>
+    <p>Gender:
+      <label><input type="radio" name="gender" value="male"> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </p>
+    <p><label>Course:
+      <select name="course">
+        <option value="">-- Select Course --</option>
+        <option>B.Sc. Computer Science</option>
+        <option>BCA</option>
+        <option>B.Com</option>
+        <option>BBA</option>
+      </select></label></p>
+    <p>Events (choose any):<br>
+      <label><input type="checkbox" name="event" value="dance"> Dance</label>
+      <label><input type="checkbox" name="event" value="music"> Music</label>
+      <label><input type="checkbox" name="event" value="hackathon"> Hackathon</label>
+      <label><input type="checkbox" name="event" value="quiz"> Quiz</label>
+    </p>
+    <p><label>Event Date: <input type="date" name="date"></label></p>
+    <p><input type="submit" value="Register"> <input type="reset" value="Clear"></p>
+  </form>
+</body>
+</html>

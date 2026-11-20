@@ -1,0 +1,20 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { padding: 50px 20px; font-family: "Segoe UI", sans-serif; background: #f0f4f8; }
+h1 { text-align: center; color: #243b53; margin-bottom: 20px; }
+.progress { max-width: 600px; height: 14px; margin: 0 auto 8px; background: #d9e2ec; border-radius: 10px; overflow: hidden; }
+.bar { height: 100%; width: 0; background: linear-gradient(90deg, #26c6da, #2979ff); border-radius: 10px; animation: fill 2s ease forwards; }
+@keyframes fill { to { width: 75%; } }
+.pct { text-align: center; margin-bottom: 40px; color: #486581; }
+.timeline { position: relative; max-width: 800px; margin: 0 auto; }
+.timeline::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; background: #2979ff; transform: translateX(-50%); }
+.item { position: relative; width: 50%; padding: 0 40px 40px; opacity: 0; animation: slide .8s ease forwards; }
+.item:nth-child(1) { animation-delay: .2s; } .item:nth-child(2) { animation-delay: .6s; } .item:nth-child(3) { animation-delay: 1s; } .item:nth-child(4) { animation-delay: 1.4s; }
+@keyframes slide { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+.left { left: 0; text-align: right; } .right { left: 50%; }
+.item::after { content: ""; position: absolute; top: 16px; width: 20px; height: 20px; background: #fff; border: 4px solid #2979ff; border-radius: 50%; }
+.left::after { right: -10px; } .right::after { left: -10px; }
+.content { padding: 18px 22px; background: #fff; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,.1); transition: transform .3s; }
+.content:hover { transform: scale(1.04); }
+.content h3 { color: #2979ff; margin-bottom: 6px; }
+@media (max-width: 600px) { .timeline::before { left: 20px; } .item { width: 100%; padding-left: 50px; padding-right: 0; left: 0 !important; text-align: left; } .item::after { left: 10px !important; right: auto; } }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01s !important; animation-delay: 0s !important; } }

@@ -1,0 +1,12 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { padding: 40px 5%; font-family: "Segoe UI", sans-serif; background: #101820; color: #fff; }
+h1 { text-align: center; margin-bottom: 30px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); grid-auto-rows: 220px; gap: 16px; }
+figure { position: relative; overflow: hidden; border-radius: 12px; }
+.wide { grid-column: span 2; } .tall { grid-row: span 2; }
+figure img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+figure:hover img { transform: scale(1.15); }
+figcaption { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; background: linear-gradient(to top, rgba(0,0,0,.8), transparent 60%); opacity: 0; transition: opacity .4s; }
+figure:hover figcaption { opacity: 1; }
+figcaption p { font-size: .9rem; color: #ccc; }
+@media (max-width: 520px) { .wide { grid-column: span 1; } }

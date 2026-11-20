@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Management Dashboard</title>
+  <!-- Bootstrap 5 (needs internet connection for CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-dark bg-dark"><div class="container-fluid">
+  <button class="btn btn-outline-light" data-bs-toggle="offcanvas" data-bs-target="#menu">Menu</button>
+  <span class="navbar-brand mb-0 h1">ProjectPulse</span>
+  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#newTask">+ New Task</button></div></nav>
+
+<div class="offcanvas offcanvas-start" id="menu"><div class="offcanvas-header"><h5>Navigation</h5><button class="btn-close" data-bs-dismiss="offcanvas"></button></div>
+  <div class="offcanvas-body"><div class="list-group"><a class="list-group-item list-group-item-action active" href="#">Overview</a><a class="list-group-item list-group-item-action" href="#">Projects</a><a class="list-group-item list-group-item-action" href="#">Team</a><a class="list-group-item list-group-item-action" href="#">Reports</a></div></div></div>
+
+<div class="container my-4">
+  <h3 class="mb-3">Active Projects</h3>
+  <div class="row g-4">
+    <div class="col-md-4"><div class="card"><div class="card-body"><h5>Website Redesign <span class="badge bg-success">Active</span></h5><p class="small text-muted">Due: 30 Dec 2026</p><div class="progress"><div class="progress-bar bg-success" style="width:75%">75%</div></div></div></div></div>
+    <div class="col-md-4"><div class="card"><div class="card-body"><h5>Mobile App <span class="badge bg-warning text-dark">On Hold</span></h5><p class="small text-muted">Due: 15 Feb 2027</p><div class="progress"><div class="progress-bar bg-warning" style="width:40%">40%</div></div></div></div></div>
+    <div class="col-md-4"><div class="card"><div class="card-body"><h5>Data Migration <span class="badge bg-danger">Delayed</span></h5><p class="small text-muted">Due: 10 Dec 2026</p><div class="progress"><div class="progress-bar bg-danger" style="width:25%">25%</div></div></div></div></div>
+  </div>
+
+  <h3 class="mt-5 mb-3">Task List</h3>
+  <div class="table-responsive"><table class="table table-bordered align-middle">
+    <thead class="table-dark"><tr><th>Task</th><th>Assigned To</th><th>Priority</th><th>Status</th><th>Progress</th></tr></thead>
+    <tbody>
+      <tr><td>Design homepage</td><td>Sneha</td><td><span class="badge text-bg-danger">High</span></td><td><span class="badge bg-success">Completed</span></td><td><div class="progress"><div class="progress-bar bg-success" style="width:100%"></div></div></td></tr>
+      <tr><td>Build login API</td><td>Rohit</td><td><span class="badge text-bg-warning">Medium</span></td><td><span class="badge bg-primary">In Progress</span></td><td><div class="progress"><div class="progress-bar" style="width:60%"></div></div></td></tr>
+      <tr><td>Write test cases</td><td>Imran</td><td><span class="badge text-bg-info">Low</span></td><td><span class="badge bg-secondary">Pending</span></td><td><div class="progress"><div class="progress-bar bg-secondary" style="width:10%"></div></div></td></tr>
+    </tbody></table></div>
+</div>
+
+<div class="modal fade" id="newTask"><div class="modal-dialog"><div class="modal-content">
+  <div class="modal-header"><h5 class="modal-title">Add New Task</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+  <form><div class="modal-body">
+    <input class="form-control mb-3" placeholder="Task name" required>
+    <select class="form-select mb-3"><option>High</option><option>Medium</option><option>Low</option></select>
+    <input type="date" class="form-control"></div>
+  <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button><button class="btn btn-primary">Save Task</button></div></form>
+</div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

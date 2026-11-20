@@ -1,0 +1,18 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { display: flex; min-height: 100vh; font-family: "Segoe UI", sans-serif; background: #eef1f6; }
+.sidebar { width: 220px; padding: 24px 0; background: #1e2a3a; color: #fff; flex-shrink: 0; }
+.sidebar h2 { padding: 0 24px 24px; color: #4fc3f7; }
+.sidebar a { display: block; padding: 14px 24px; color: #cfd8dc; text-decoration: none; transition: background .2s; }
+.sidebar a:hover, .sidebar a.active { background: #2f4258; color: #fff; border-left: 4px solid #4fc3f7; }
+.main { flex: 1; padding: 24px; display: flex; flex-direction: column; gap: 24px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: #fff; border-radius: 12px; }
+.stats { display: flex; flex-wrap: wrap; gap: 20px; }
+.stat { flex: 1 1 180px; padding: 24px; border-radius: 12px; color: #fff; }
+.stat h3 { font-size: 1.9rem; }
+.blue { background: #2196f3; } .green { background: #43a047; } .orange { background: #fb8c00; } .red { background: #e53935; }
+.activity { padding: 24px; background: #fff; border-radius: 12px; }
+.activity h2 { margin-bottom: 14px; }
+.activity ul { list-style: none; }
+.activity li { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #eee; }
+.activity small { color: #888; }
+@media (max-width: 700px) { body { flex-direction: column; } .sidebar { width: 100%; padding: 12px 0; } .sidebar nav { display: flex; overflow-x: auto; } .sidebar a { white-space: nowrap; } }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Hospital Appointment Booking</title></head>
+<body>
+  <h1>Sanjeevani Hospital - Appointment Booking</h1>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Patient Details</legend>
+      <p><label>Name: <input type="text" name="name" required></label></p>
+      <p><label>Age: <input type="number" name="age" min="0" max="120" required></label></p>
+      <p>Gender:
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+      </p>
+      <p><label>Phone: <input type="tel" name="phone" required></label></p>
+    </fieldset>
+    <fieldset>
+      <legend>Appointment Details</legend>
+      <p><label>Department:
+        <select name="department">
+          <option>General Medicine</option><option>Cardiology</option><option>Orthopedics</option><option>Pediatrics</option><option>Dermatology</option>
+        </select></label></p>
+      <p><label>Doctor:
+        <select name="doctor">
+          <option>Dr. A. Kulkarni</option><option>Dr. S. Deshmukh</option><option>Dr. M. Iyer</option>
+        </select></label></p>
+      <p><label>Date: <input type="date" name="date" required></label>
+         <label>Time: <input type="time" name="time" required></label></p>
+      <p><label>Symptoms:<br><textarea name="symptoms" rows="3" cols="45"></textarea></label></p>
+    </fieldset>
+    <fieldset>
+      <legend>Medical History</legend>
+      <label><input type="checkbox" name="history" value="diabetes"> Diabetes</label>
+      <label><input type="checkbox" name="history" value="bp"> Blood Pressure</label>
+      <label><input type="checkbox" name="history" value="asthma"> Asthma</label>
+      <label><input type="checkbox" name="history" value="none"> None</label>
+      <p><label>Other conditions / allergies:<br><textarea name="other" rows="2" cols="45"></textarea></label></p>
+    </fieldset>
+    <p><button type="submit">Book Appointment</button></p>
+  </form>
+</body>
+</html>
