@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Word Analyzer</title>
+</head>
+<body>
+
+    <h2>Word Analyzer</h2>
+
+    <script>
+
+        let str = prompt("Enter a sentence:");
+
+        let characters = 0;
+        let vowels = 0;
+        let consonants = 0;
+        let spaces = 0;
+
+        let reverse = "";
+
+        let longest = "";
+        let word = "";
+        for (let i = 0; i < str.length; i++) {
+
+            let ch = str[i];
+            let lower = ch.toLowerCase();
+            if (ch !== " ") {
+                characters++;
+            }
+
+            if (ch === " ") {
+                spaces++;
+            }
+
+            if (lower >= 'a' && lower <= 'z') {
+
+                if (lower === 'a' || lower === 'e' || lower === 'i' || lower === 'o' || lower === 'u') {
+                    vowels++;
+                }
+                else {
+                    consonants++;
+                }
+            }
+ 
+            reverse = ch + reverse;
+
+
+            if (ch !== " ") {
+                word = word + ch;
+            }
+            else {
+                if (word.length > longest.length) {
+                    longest = word;
+                }
+
+                word = "";
+            }
+        }
+
+
+        if (word.length > longest.length) {
+            longest = word;
+        }
+
+
+        document.write("<h3>Word Analyzer Result</h3>");
+
+        document.write("Total Characters (excluding spaces): " + characters + "<br>");
+        document.write("Total Vowels: " + vowels + "<br>");
+        document.write("Total Consonants: " + consonants + "<br>");
+        document.write("Total Spaces: " + spaces + "<br>");
+        document.write("Reverse Sentence: " + reverse + "<br>");
+        document.write("Longest Word: " + longest + "<br>");
+
+    </script>
+
+</body>
+</html>

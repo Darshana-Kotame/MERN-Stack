@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shopping Mall Billing System</title>
+</head>
+<body>
+
+    <h2>Shopping Mall Billing System</h2>
+
+    <script>
+
+        let customer = prompt("Enter Customer Name:");
+
+        let n = parseInt(prompt("Enter Number of Products Purchased:"));
+
+        let totalAmount = 0;
+        let totalQuantity = 0;
+
+        for (let i = 1; i <= n; i++) {
+
+            document.write("<h3>Product " + i + "</h3>");
+
+            let name = prompt("Enter Product Name:");
+            let price = Number(prompt("Enter Product Price:"));
+            let quantity = parseInt(prompt("Enter Quantity:"));
+
+            let amount = price * quantity;
+
+            totalAmount = totalAmount + amount;
+            totalQuantity = totalQuantity + quantity;
+
+        }
+
+        let discount = 0;
+
+        if (totalAmount < 1000) {
+            discount = 0;
+        }
+        else if (totalAmount <= 4999) {
+            discount = totalAmount * 5 / 100;
+        }
+        else if (totalAmount <= 9999) {
+            discount = totalAmount * 10 / 100;
+        }
+        else {
+            discount = totalAmount * 15 / 100;
+        }
+
+        let additionalDiscount = 0;
+
+        if (totalQuantity > 5) {
+            additionalDiscount = 100;
+        }
+
+        let finalAmount = totalAmount - discount - additionalDiscount;
+
+        let category = "";
+
+        if (finalAmount > 10000) {
+            category = "Premium Customer";
+        }
+        else {
+            category = "Regular Customer";
+        }
+        document.write("<h2>Shopping Bill Summary</h2>");
+
+        document.write("Customer Name: " + customer + "<br><br>");
+
+        document.write("Total Products: " + n + "<br><br>");
+
+        document.write("Total Quantity: " + totalQuantity + "<br><br>");
+
+        document.write("Total Amount: ₹" + totalAmount + "<br><br>");
+
+        document.write("Discount: ₹" + discount + "<br><br>");
+
+        document.write("Additional Discount: ₹" + additionalDiscount + "<br><br>");
+
+        document.write("<h3>Final Amount: ₹" + finalAmount + "</h3>");
+
+        document.write("<h3>Customer Category: " + category + "</h3>");
+
+    </script>
+
+</body>
+</html>

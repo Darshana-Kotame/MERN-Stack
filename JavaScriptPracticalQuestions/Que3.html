@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATM System</title>
+</head>
+<body>
+
+    <h2>Digital ATM Withdrawal System</h2>
+
+    <script>
+        let balance = 10000;
+let choice;
+
+do {
+    choice = parseInt(prompt(
+        "===== ATM MENU =====\n" +
+        "1. Check Balance\n" +
+        "2. Deposit Money\n" +
+        "3. Withdraw Money\n" +
+        "4. Exit\n\n" +
+        "Enter your choice:"
+    ));
+
+    switch (choice) {
+
+        case 1:
+            alert("Available Balance: ₹" + balance);
+            console.log("Available Balance: ₹" + balance);
+            break;
+
+        case 2:
+            let deposit = Number(prompt("Enter Deposit Amount:"));
+
+            if (deposit > 0 && Number.isFinite(deposit)) {
+                balance = balance + deposit;
+
+                alert("Money Deposited Successfully!\nCurrent Balance: ₹" + balance);
+                console.log("Deposited Amount: ₹" + deposit);
+                console.log("Current Balance: ₹" + balance);
+            }
+            else {
+                alert("Invalid Deposit Amount!");
+            }
+            break;
+
+        case 3:
+            let withdraw = Number(prompt("Enter Withdrawal Amount:"));
+
+            if (withdraw <= 0 || !Number.isFinite(withdraw)) {
+                alert("Please Enter a Valid Amount!");
+            }
+            else if (withdraw % 100 !== 0) {
+                alert("Withdrawal Amount Must Be a Multiple of 100!");
+            }
+            else if (withdraw > balance) {
+                alert("Insufficient Balance!");
+            }
+            else {
+                balance = balance - withdraw;
+
+                alert("Please Collect Your Cash!\nRemaining Balance: ₹" + balance);
+                console.log("Withdrawn Amount: ₹" + withdraw);
+                console.log("Remaining Balance: ₹" + balance);
+            }
+            break;
+
+        case 4:
+            alert("Thank You for Using Our ATM!");
+            console.log("ATM Session Ended.");
+            break;
+
+        default:
+            alert("Invalid Choice! Please Select Between 1 and 4.");
+    }
+
+} while (choice !== 4);
+    </script>
+
+</body>
+</html>

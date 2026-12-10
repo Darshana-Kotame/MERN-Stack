@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Username Validation</title>
+</head>
+<body>
+
+    <h2>Username Validation System</h2>
+
+    <script>
+
+        let username = prompt("Enter your username:");
+
+        let valid = true;
+        let reason = "";
+        if (username.length < 5) {
+            valid = false;
+            reason += "Username must contain at least 5 characters.<br>";
+        }
+        for (let i = 0; i < username.length; i++) {
+            if (username[i] === " ") {
+                valid = false;
+                reason += "Username must not contain spaces.<br>";
+                break;
+            }
+        }
+        let first = username[0].toLowerCase();
+
+        if (first < 'a' || first > 'z') {
+            valid = false;
+            reason += "Username must start with an alphabet.<br>";
+        }
+        let hasNumber = false;
+
+        for (let i = 0; i < username.length; i++) {
+            if (username[i] >= '0' && username[i] <= '9') {
+                hasNumber = true;
+                break;
+            }
+        }
+
+        if (hasNumber === false) {
+            valid = false;
+            reason += "Username must contain at least one number.<br>";
+        }
+        let last = username[username.length - 1];
+
+        if (last >= '0' && last <= '9') {
+            valid = false;
+            reason += "Username must not end with a number.<br>";
+        }
+        if (valid) {
+            document.write("<h2 style='color:green'>Valid Username!</h2>");
+        }
+        else {
+            document.write("<h2 style='color:red'>Invalid Username!</h2>");
+            document.write("<h3>Reasons:</h3>");
+            document.write(reason);
+        }
+
+    </script>
+
+</body>
+</html>

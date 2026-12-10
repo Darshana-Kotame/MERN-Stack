@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Checker</title>
+</head>
+<body>
+
+    <h2>Number Checker</h2>
+
+    <script>
+
+        let number=Number(prompt("Enter the Number : "));
+
+        if(number>0){
+            console.log(" Number is Positive")
+        }
+
+        else if(number<0){
+            console.log(" Number is Negative")
+        }
+
+        else{
+            console.log("Number is Zero")
+        }
+
+        if(number%2==0){
+            console.log("Number is Even")
+        }
+
+        else{
+            console.log("Number is Odd")
+        }
+
+        if(number%3==0 && number%5==0){
+            console.log("Number is Divided By Both 3 and 5")
+        }
+
+        else{
+            console.log("Number is Not Divided By 3 and 5")
+        }
+
+        if(number<=99 && number>=10){
+            console.log("Given Number is Two Digit")
+        }
+
+        else if(number<=100 && number>=999){
+            console.log("Given Number is Three Digit")
+
+        }
+
+        else{
+            console.log("Number is Other Than Two and Three Digit")
+        }
+
+    </script>
+
+</body>
+</html>
