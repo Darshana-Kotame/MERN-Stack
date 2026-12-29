@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Even and Odd Number Filter</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .card-body { min-height: 70px; }
+  </style>
+</head>
+<body class="bg-light">
+  <main class="container py-5" style="max-width:700px">
+    <div class="card shadow-sm">
+      <div class="card-body p-4">
+        <h1 class="h3 mb-4">Even and Odd Number Filter</h1>
+        <form id="form" class="d-flex flex-wrap gap-2 mb-3" novalidate>
+          <input type="number" id="numberInput" class="form-control w-auto flex-grow-1" placeholder="Enter a whole number" aria-label="Enter a whole number">
+          <button type="submit" class="btn btn-primary">Add Number</button>
+          <button type="button" id="showEven" class="btn btn-success">Show Even</button>
+          <button type="button" id="showOdd" class="btn btn-warning">Show Odd</button>
+          <button type="button" id="clear" class="btn btn-danger">Clear</button>
+        </form>
+        <div id="error" class="text-danger small mb-2"></div>
+        <p>Original Array: <span id="original">None</span></p>
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <div class="card border-success">
+              <div class="card-header text-bg-success">Even Numbers</div>
+              <div class="card-body" id="even"></div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card border-warning">
+              <div class="card-header text-bg-warning">Odd Numbers</div>
+              <div class="card-body" id="odd"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
